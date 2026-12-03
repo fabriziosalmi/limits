@@ -211,14 +211,14 @@ and does not need an `if`.
 
      ```yaml
      # traefik.yml
-     ...
+     # ...
      http:
        middlewares:
          # Insert content of traefik_rate_limit.conf here
        routers:
         # Add the rate limit middlewares to the routes
 
-     ...
+     # ...
      ```
 ### 4. Haproxy Rate Limit Integration
     *   Copy `rate_limit_rules/haproxy/haproxy_rate_limit.conf` to your server.
